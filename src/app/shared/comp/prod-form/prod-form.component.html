@@ -1,0 +1,26 @@
+<div class="card mb-5">
+    <div class="card-body">
+        <form #prodForm="ngForm" (ngSubmit)="onAdd()">
+            <div class="form-group">
+                <label for="pName">Product Name</label>
+                <input
+                ngModel
+                required
+                name="pName"
+                type="text" class="form-control">
+            </div>
+             <div class="form-group">
+                <label for="pInfo">Product Details</label>
+                <textarea 
+                 ngModel
+                required
+                name="pInfo"
+                type="text" class="form-control"
+                rows="4"></textarea> 
+            </div>
+            <button
+            [disabled]="prodForm.invalid"
+            mat-raised-button color="primary" class="btn-block" type="submit">Add Product</button>
+        </form>
+    </div>
+</div>
